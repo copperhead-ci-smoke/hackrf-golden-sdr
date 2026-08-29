@@ -1,0 +1,1 @@
+- 2026-08-29 [run 2026-08-29T22-23-14-481Z] Defer LPC4320 GPIO assignments for MDIO/MDC/RESET_N/INT_N | why: The installed libraries do not contain a verifiable LPC4320 symbol/pinout, so MCU-pin selection cannot be made safely in this run. | affects: ecad/hackrf-one.kicad_sch, docs/SPEC.md
