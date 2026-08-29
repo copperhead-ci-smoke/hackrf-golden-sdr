@@ -1,27 +1,12 @@
-# copperhead board template
+# hackrf-golden-sdr
 
-The skeleton a hosted `copperhead create` run starts from. A repository
-generated from this template already has the directories the CLI writes into,
-so the first run adds a design rather than a layout.
+Golden-board test fixture for copperhead hosted agent runs.
 
-| Directory | Holds |
-| --- | --- |
-| `docs/` | the brief, and the documents copperhead keeps in step with the design |
-| `ecad/` | the KiCad project: schematic, board, and its libraries |
-| `mcad/` | enclosure and mechanical files, when a board has them |
-| `firmware/` | firmware, when a board runs any |
+The ECAD design under `ecad/` is the **HackRF One** by Great Scott Gadgets,
+an open source software defined radio whose only data interface is USB 2.0
+(LPC4320 MCU, MAX5864 baseband codec, MAX2837 transceiver, RFFC5072 mixer).
+Imported unmodified from https://github.com/greatscottgadgets/hackrf
+(`hardware/hackrf-one`, GPL-2.0 — see `ecad/LICENSE`).
 
-Nothing here is a design. Replace it by describing what you want to build.
-
-## Working locally
-
-The CLI needs no account and no cloud:
-
-```bash
-npm i -g copperhead
-copperhead check          # ERC, DRC, and doc drift. No model, no network.
-copperhead do "..."       # propose, edit, verify, commit
-```
-
-Licensed MIT, so a board built from it carries no obligation from the
-template itself.
+It exists as a realistic, non-trivial reference design against which `do`
+runs are exercised, e.g. "add a gigabit Ethernet interface".
