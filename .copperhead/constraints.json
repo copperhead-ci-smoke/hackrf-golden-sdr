@@ -1,0 +1,10 @@
+{
+  "ethernet.mcu_pin_mapping_unresolved": {
+    "value": "LPC4320 GPIO hookup for KSZ9031RNXCA MDIO/MDC/RESET_N/INT_N deferred until a verifiable LPC4320 symbol/pinout is available",
+    "source": "This run's KiCad library search found no installed LPC4320 symbol; requested MCU GPIO mapping cannot be verified here.",
+    "affects": [
+      "ecad/hackrf-one.kicad_sch",
+      "docs/SPEC.md"
+    ]
+  }
+}
