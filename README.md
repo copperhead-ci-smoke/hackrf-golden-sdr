@@ -10,3 +10,5 @@ Imported unmodified from https://github.com/greatscottgadgets/hackrf
 
 It exists as a realistic, non-trivial reference design against which `do`
 runs are exercised, e.g. "add a gigabit Ethernet interface".
+
+This board was used for a copperhead chat smoke test.
